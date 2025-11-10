@@ -1,0 +1,15 @@
+Create a new repository on GitHub named activity_php. Then, clone the repository into your local AMPPS www directory through Visual Studio Code. Within it, create a new file named index.php.
+
+Add the following elements to index.html:
+
+A heading 1 with the text “Exploring WordPress Customization”
+A paragraph with your first and last name
+A paragraph with the current date
+Using PHP, include the following:
+
+Define at least three different types of variables (e.g., string, integer, boolean)
+A user-defined function that uses at least two of your variables
+An echo statement to display the results in a heading 2
+An echo statement comparing JavaScript and PHP in a paragraph
+Your submission must contain the link to your GitHub repository as a text entry.
+
